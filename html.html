@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML - Markup Language</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <span class="logo-text">Angat Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="fullstack.html" class="nav-link">Full Stack</a></li>
+                <li><a href="html.html" class="nav-link active">HTML</a></li>
+                <li><a href="css.html" class="nav-link">CSS</a></li>
+                <li><a href="bootstrap.html" class="nav-link">Bootstrap</a></li>
+                <li><a href="javascript.html" class="nav-link">JavaScript</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section-hero">
+        <div>
+            <h1>HTML</h1>
+            <p>HyperText Markup Language - The Foundation of Web Pages</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section-content">
+        <div class="content-grid">
+            <div class="content-text">
+                <h2>What is HTML?</h2>
+                <p>
+                    HTML (HyperText Markup Language) is the standard markup language used to create web pages. It provides the structure and semantic meaning to web content by using a system of tags and elements. HTML is not a programming language; rather, it's a markup language that tells web browsers how to display text, images, links, and other media.
+                </p>
+                <p style="margin-top: 1rem;">
+                    The term "HyperText" refers to text containing links that connect to other documents. "Markup" refers to the tags that mark up or annotate text to indicate how it should be displayed. HTML has been evolving since its creation in 1991, with the latest version being HTML5, which introduced semantic elements and better support for multimedia.
+                </p>
+                <h3>Core Purpose</h3>
+                <p>
+                    HTML creates the semantic structure of web content. It defines what elements are headings, paragraphs, lists, links, and other content types. This semantic structure is crucial for accessibility, search engine optimization (SEO), and maintainability of web applications.
+                </p>
+            </div>
+            <div class="content-image">📝</div>
+        </div>
+
+        <div class="example-box">
+            <h4>Basic HTML Structure</h4>
+            <div class="code-block">
+                <code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Welcome to My Page&lt;/h1&gt;
+    &lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                </code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">
+                Every HTML document follows this basic structure: a DOCTYPE declaration, html element containing head and body sections. The head contains metadata, while the body contains visible content.
+            </p>
+        </div>
+
+        <div class="content-grid" style="margin-top: 4rem;">
+            <div class="content-image">🏗️</div>
+            <div class="content-text">
+                <h2>HTML Elements and Tags</h2>
+                <p>
+                    HTML elements are created using tags, which are keywords surrounded by angle brackets. Most elements have an opening tag and a closing tag, with content in between. Tags tell the browser what the content represents, enabling proper rendering and semantic understanding.
+                </p>
+                <h3>Common HTML Elements</h3>
+                <ul class="features-list">
+                    <li><strong>&lt;h1&gt; to &lt;h6&gt;:</strong> Heading levels from most to least important</li>
+                    <li><strong>&lt;p&gt;:</strong> Paragraph text</li>
+                    <li><strong>&lt;a&gt;:</strong> Hyperlinks to other pages or resources</li>
+                    <li><strong>&lt;img&gt;:</strong> Embed images in the document</li>
+                    <li><strong>&lt;ul&gt;, &lt;ol&gt;:</strong> Unordered and ordered lists</li>
+                    <li><strong>&lt;div&gt;, &lt;section&gt;:</strong> Container elements for grouping content</li>
+                    <li><strong>&lt;form&gt;, &lt;input&gt;:</strong> For user input and data collection</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h3>Semantic HTML Example</h3>
+            <div class="code-block">
+                <code>
+&lt;header&gt;
+    &lt;nav&gt;&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h1&gt;Article Title&lt;/h1&gt;
+        &lt;p&gt;Article content...&lt;/p&gt;
+    &lt;/article&gt;
+    &lt;aside&gt;
+        &lt;h2&gt;Sidebar&lt;/h2&gt;
+    &lt;/aside&gt;
+&lt;/main&gt;
+&lt;footer&gt;&lt;/footer&gt;
+                </code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">
+                HTML5 introduced semantic elements like &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;section&gt;, and &lt;footer&gt;. These elements clearly describe their meaning, improving accessibility and SEO.
+            </p>
+        </div>
+
+        <div class="content-text" style="margin-top: 4rem;">
+            <h2>Importance of HTML in Web Development</h2>
+            <p>
+                HTML is the foundation of every website. Without HTML, there would be no structure for web browsers to interpret and display. HTML works in conjunction with CSS for styling and JavaScript for interactivity, creating the complete web experience. Learning HTML is the first step for anyone entering web development, as it teaches you how to think about content structure and semantic meaning.
+            </p>
+            <h3>Best Practices</h3>
+            <ul class="features-list">
+                <li><strong>Use Semantic Elements:</strong> Choose meaningful tags that describe your content</li>
+                <li><strong>Maintain Proper Structure:</strong> Organize content logically with proper nesting</li>
+                <li><strong>Accessibility First:</strong> Use alt text for images and proper heading hierarchy</li>
+                <li><strong>Validate Your Code:</strong> Ensure your HTML is valid and well-formed</li>
+                <li><strong>Mobile Responsive:</strong> Include viewport meta tags for responsive design</li>
+            </ul>
+        </div>
+
+        <div class="interactive-demo">
+            <h3>🎯 Live HTML Demonstration</h3>
+            <p style="margin-bottom: 1rem; color: var(--text-secondary);">Click to see different HTML elements in action:</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 0.8rem; margin-bottom: 1.5rem;">
+                <button onclick="showHTMLElement('heading')">Show Heading</button>
+                <button onclick="showHTMLElement('paragraph')">Show Paragraph</button>
+                <button onclick="showHTMLElement('list')">Show List</button>
+                <button onclick="showHTMLElement('link')">Show Link</button>
+                <button onclick="showHTMLElement('form')">Show Form</button>
+            </div>
+            <div id="htmlDemoOutput" style="background: var(--tertiary-bg); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color); display: none;">
+                <p><strong style="color: var(--accent-color);">HTML Rendered Output:</strong></p>
+                <div id="demoContent" style="margin-top: 1rem; padding: 1rem; background: var(--primary-bg); border-radius: 6px; border-left: 4px solid var(--accent-color);"></div>
+                <div id="codeDisplay" style="margin-top: 1rem; padding: 1rem; background: var(--primary-bg); border-radius: 6px; border-left: 4px solid var(--accent-secondary); font-family: monospace; font-size: 0.9rem; color: var(--accent-secondary); overflow-x: auto;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Angat Portfolio - CET138 Assignment</p>
+        <p class="footer-subtitle">Created with HTML, CSS, and JavaScript</p>
+    </footer>
+
+    <script src="style.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Styling and Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <span class="logo-text">Angat Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="fullstack.html" class="nav-link">Full Stack</a></li>
+                <li><a href="html.html" class="nav-link">HTML</a></li>
+                <li><a href="css.html" class="nav-link active">CSS</a></li>
+                <li><a href="bootstrap.html" class="nav-link">Bootstrap</a></li>
+                <li><a href="javascript.html" class="nav-link">JavaScript</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section-hero">
+        <div>
+            <h1>CSS</h1>
+            <p>Cascading Style Sheets - The Art of Web Design</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section-content">
+        <div class="content-grid">
+            <div class="content-text">
+                <h2>What is CSS?</h2>
+                <p>
+                    CSS (Cascading Style Sheets) is a stylesheet language used to describe how HTML elements should be displayed. While HTML provides structure, CSS provides the visual presentation and layout of web pages. CSS allows developers to create beautiful, responsive, and interactive designs that work across different devices and screen sizes.
+                </p>
+                <p style="margin-top: 1rem;">
+                    The term "Cascading" refers to the way CSS applies styles—rules cascade from more general to more specific, and later rules override earlier ones. This cascading nature, combined with specificity and inheritance, makes CSS a powerful tool for managing consistent styling across entire websites and applications.
+                </p>
+                <h3>The Power of Separation</h3>
+                <p>
+                    CSS allows separation of concerns by keeping style information separate from HTML content. This separation makes websites easier to maintain, allows for code reuse, and enables designers and developers to work independently. With CSS, you can control the appearance of thousands of pages from a single stylesheet.
+                </p>
+            </div>
+            <div class="content-image">🎨</div>
+        </div>
+
+        <div class="example-box">
+            <h4>CSS Syntax and Selectors</h4>
+            <div class="code-block">
+                <code>
+/* Element Selector */
+p { color: blue; }
+
+/* Class Selector */
+.highlight { background-color: yellow; }
+
+/* ID Selector */
+#header { padding: 20px; }
+
+/* Attribute Selector */
+input[type="text"] { border: 1px solid gray; }
+
+/* Pseudo-class */
+a:hover { color: red; }
+
+/* Descendant Selector */
+div p { margin: 10px; }
+                </code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">
+                CSS uses selectors to target HTML elements and apply styles. Different selector types have different specificity levels, allowing precise control over element styling.
+            </p>
+        </div>
+
+        <div class="content-grid" style="margin-top: 4rem;">
+            <div class="content-image">📐</div>
+            <div class="content-text">
+                <h2>Core CSS Concepts</h2>
+                <p>
+                    Modern CSS includes advanced layout techniques like Flexbox and CSS Grid, which revolutionized responsive web design. These tools make it easier to create flexible, responsive layouts that adapt to different screen sizes without needing complex workarounds.
+                </p>
+                <h3>Essential CSS Properties</h3>
+                <ul class="features-list">
+                    <li><strong>Box Model:</strong> Margin, padding, border, and content dimensions</li>
+                    <li><strong>Colors & Backgrounds:</strong> Text colors, gradients, and background images</li>
+                    <li><strong>Typography:</strong> Font families, sizes, weights, and text styling</li>
+                    <li><strong>Flexbox:</strong> Flexible one-dimensional layouts</li>
+                    <li><strong>CSS Grid:</strong> Powerful two-dimensional layout system</li>
+                    <li><strong>Animations & Transitions:</strong> Motion and effects over time</li>
+                    <li><strong>Responsive Design:</strong> Media queries for different screen sizes</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h3>Flexbox and Grid Example</h3>
+            <div class="code-block">
+                <code>
+/* Flexbox Layout */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* CSS Grid */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+                </code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">
+                Flexbox and Grid are modern layout tools that eliminate the need for float-based layouts. Media queries enable responsive design by applying different styles based on screen size.
+            </p>
+        </div>
+
+        <div class="content-text" style="margin-top: 4rem;">
+            <h2>CSS in Modern Web Development</h2>
+            <p>
+                CSS has evolved dramatically over the years. Modern CSS supports variables (custom properties), which enable consistent theming and easier maintenance. The entire dark theme portfolio you're viewing is powered by CSS variables, allowing for easy color scheme switching. Advanced features like CSS-in-JS frameworks and preprocessors like SCSS have made CSS even more powerful for building scalable applications.
+            </p>
+            <h3>Best Practices</h3>
+            <ul class="features-list">
+                <li><strong>Use CSS Variables:</strong> Define reusable color schemes and sizing</li>
+                <li><strong>Mobile-First Approach:</strong> Design for mobile, then enhance for larger screens</li>
+                <li><strong>Semantic Class Names:</strong> Use descriptive names like .button-primary</li>
+                <li><strong>Minimize Specificity:</strong> Keep selectors as simple as possible</li>
+                <li><strong>Organize Code:</strong> Group related styles logically</li>
+                <li><strong>Performance:</strong> Optimize for faster load times and smooth animations</li>
+            </ul>
+        </div>
+
+        <div class="interactive-demo">
+            <h3>🎯 Interactive CSS Styling Demo</h3>
+            <p style="margin-bottom: 1rem; color: var(--text-secondary);">Apply different CSS styles to see the results:</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 0.8rem; margin-bottom: 1.5rem;">
+                <button onclick="applyCSSStyle('colors')">Colors</button>
+                <button onclick="applyCSSStyle('transform')">Transform</button>
+                <button onclick="applyCSSStyle('shadow')">Shadow</button>
+                <button onclick="applyCSSStyle('animation')">Animation</button>
+                <button onclick="applyCSSStyle('gradient')">Gradient</button>
+            </div>
+            <div id="cssDemoBox" style="margin-top: 1rem; padding: 2rem; background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(255, 0, 110, 0.1)); border: 2px solid var(--border-color); border-radius: 12px; text-align: center; transition: all 0.3s ease; min-height: 150px; display: flex; align-items: center; justify-content: center;">
+                <div>
+                    <p style="text-align: center; color: var(--accent-color); font-weight: bold; font-size: 1.2rem;">
+                        ✨ CSS makes everything beautiful!
+                    </p>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem; font-size: 0.9rem;">Click a button above to apply styles</p>
+                </div>
+            </div>
+            <div id="cssCodeDisplay" style="margin-top: 1rem; padding: 1rem; background: var(--tertiary-bg); border-radius: 8px; border-left: 4px solid var(--accent-secondary); font-family: monospace; font-size: 0.9rem; color: var(--accent-secondary); display: none; overflow-x: auto;"></div>
+        </div>
+
+        <div class="content-text" style="margin-top: 4rem;">
+            <h2>CSS Features Demonstrated in This Portfolio</h2>
+            <p>
+                This portfolio showcases numerous CSS techniques and best practices. The dark theme uses CSS variables for consistent color management. Gradients create visual depth and interest. Animations and transitions provide smooth, professional interactions. Media queries ensure responsiveness across all device sizes. The layout combines both Flexbox and Grid techniques for optimal structure. Hover effects, transforms, and shadows add subtle visual feedback. By examining this portfolio's stylesheet, you can learn practical CSS techniques used in modern web applications.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Angat Portfolio - CET138 Assignment</p>
+        <p class="footer-subtitle">Created with HTML, CSS, and JavaScript</p>
+    </footer>
+
+    <script src="style.js"></script>
+</body>
+</html>

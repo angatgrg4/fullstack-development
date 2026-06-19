@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Framework</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <span class="logo-text">Angat Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="fullstack.html" class="nav-link">Full Stack</a></li>
+                <li><a href="html.html" class="nav-link">HTML</a></li>
+                <li><a href="css.html" class="nav-link">CSS</a></li>
+                <li><a href="bootstrap.html" class="nav-link active">Bootstrap</a></li>
+                <li><a href="javascript.html" class="nav-link">JavaScript</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section-hero">
+        <div>
+            <h1>Bootstrap Framework</h1>
+            <p>Building Responsive Websites with a Powerful Frontend Framework</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section-content">
+        <div class="content-grid">
+            <div class="content-text">
+                <h2>What is Bootstrap?</h2>
+                <p>
+                    Bootstrap is a popular open-source frontend framework developed by Twitter, now maintained by the Bootstrap team. It provides a comprehensive set of pre-built components, utilities, and a responsive grid system that accelerates web development. Bootstrap includes ready-to-use CSS classes and JavaScript components, allowing developers to create professional-looking websites quickly without writing extensive custom CSS.
+                </p>
+                <p style="margin-top: 1rem;">
+                    Bootstrap is built on the principle of mobile-first design, meaning it prioritizes mobile experiences and enhances them for larger screens. The framework includes a 12-column grid system that makes creating responsive layouts straightforward. With Bootstrap, you can build anything from simple websites to complex web applications while maintaining consistency across browsers and devices.
+                </p>
+                <h3>Why Use Bootstrap?</h3>
+                <p>
+                    Bootstrap significantly reduces development time by providing pre-built components like navbars, buttons, forms, cards, and modals. It handles browser compatibility issues automatically, ensuring your website works across different browsers and devices. The active community and extensive documentation make it easy to learn and troubleshoot. Bootstrap is production-ready and used by thousands of websites worldwide.
+                </p>
+            </div>
+            <div class="content-image">📦</div>
+        </div>
+
+        <div class="example-box">
+            <h4>Bootstrap Grid System</h4>
+            <div class="code-block">
+                <code>
+&lt;div class="container"&gt;
+    &lt;div class="row"&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;p&gt;This column takes 6 columns on medium screens&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;p&gt;This column also takes 6 columns&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+/* Grid Breakpoints */
+col-xs (Extra small)
+col-sm (Small)
+col-md (Medium)
+col-lg (Large)
+col-xl (Extra large)
+                </code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">
+                Bootstrap's grid system is based on 12 columns, allowing flexible layouts. Classes like col-md-6 specify how many columns an element should span at different screen sizes.
+            </p>
+        </div>
+
+        <div class="content-grid" style="margin-top: 4rem;">
+            <div class="content-image">🎛️</div>
+            <div class="content-text">
+                <h2>Bootstrap Components and Features</h2>
+                <p>
+                    Bootstrap comes loaded with useful components that handle common UI patterns. These components are fully styled and customizable, saving developers hours of coding and testing. Whether you need navigation bars, dropdown menus, modals, alerts, or form controls, Bootstrap has them pre-built and tested.
+                </p>
+                <h3>Key Bootstrap Components</h3>
+                <ul class="features-list">
+                    <li><strong>Navigation & Navbar:</strong> Responsive navigation bars with dropdown menus</li>
+                    <li><strong>Buttons:</strong> Multiple button styles and sizes</li>
+                    <li><strong>Forms & Input Groups:</strong> Pre-styled form elements</li>
+                    <li><strong>Cards:</strong> Flexible container for content</li>
+                    <li><strong>Modal Dialogs:</strong> Popup windows for alerts and forms</li>
+                    <li><strong>Alerts:</strong> Contextual feedback messages</li>
+                    <li><strong>Pagination & Breadcrumbs:</strong> Navigation aids</li>
+                    <li><strong>Carousels:</strong> Image sliders and presentations</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h3>Bootstrap Card Component Example</h3>
+            <div class="code-block">
+                <code>
+&lt;div class="card"&gt;
+    &lt;img class="card-img-top" src="image.jpg" alt="Card image"&gt;
+    &lt;div class="card-body"&gt;
+        &lt;h5 class="card-title"&gt;Card Title&lt;/h5&gt;
+        &lt;p class="card-text"&gt;Some quick example text...&lt;/p&gt;
+        &lt;a href="#" class="btn btn-primary"&gt;Go somewhere&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+                </code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">
+                Cards are versatile containers for displaying content. They're commonly used for product listings, articles, team members, and any grouped content that needs a cohesive presentation.
+            </p>
+        </div>
+
+        <div class="content-text" style="margin-top: 4rem;">
+            <h2>Responsive Design with Bootstrap</h2>
+            <p>
+                Bootstrap's responsive grid system and utility classes make it simple to create layouts that adapt to any screen size. The framework uses breakpoints to apply different styles at different viewport widths. You can specify different column sizes for mobile, tablet, and desktop screens using responsive classes. This mobile-first approach ensures that your website provides an optimal experience across all devices without maintaining multiple versions.
+            </p>
+            <h3>Utility Classes</h3>
+            <ul class="features-list">
+                <li><strong>Spacing:</strong> m-1, p-2, mt-3 for margins and padding</li>
+                <li><strong>Text Utilities:</strong> text-center, text-muted, font-weight-bold</li>
+                <li><strong>Display Properties:</strong> d-flex, d-none, d-block, d-grid</li>
+                <li><strong>Colors:</strong> bg-primary, text-success, border-danger</li>
+                <li><strong>Sizing:</strong> w-50, h-100, mw-100</li>
+                <li><strong>Positioning:</strong> position-relative, position-absolute</li>
+            </ul>
+        </div>
+
+        <div class="interactive-demo">
+            <h3>🎯 Bootstrap Grid & Components Demo</h3>
+            <p style="margin-bottom: 1rem; color: var(--text-secondary);">Click buttons to see responsive layouts and components:</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 0.8rem; margin-bottom: 1.5rem;">
+                <button onclick="showBootstrapDemo('grid')">Grid System</button>
+                <button onclick="showBootstrapDemo('cards')">Cards</button>
+                <button onclick="showBootstrapDemo('buttons')">Buttons</button>
+                <button onclick="showBootstrapDemo('alerts')">Alerts</button>
+            </div>
+            <div id="bootstrapDemoOutput" style="margin-top: 1.5rem; display: none;">
+                <div id="bootstrapContent" style="display: grid; gap: 1rem;"></div>
+                <div id="bootstrapCode" style="margin-top: 1rem; padding: 1rem; background: var(--tertiary-bg); border-radius: 8px; border-left: 4px solid var(--accent-secondary); font-family: monospace; font-size: 0.9rem; color: var(--accent-secondary); overflow-x: auto;"></div>
+            </div>
+        </div>
+
+        <div class="content-text" style="margin-top: 4rem;">
+            <h2>Bootstrap Customization</h2>
+            <p>
+                While Bootstrap provides excellent default styling, it's easily customizable. You can override Bootstrap's variables and styles using custom CSS. Bootstrap's source code includes Sass variables for colors, fonts, and sizing, allowing deep customization while maintaining consistency. Many developers use Bootstrap as a starting point and then layer custom CSS for their brand identity and unique design requirements.
+            </p>
+            <p style="margin-top: 1rem;">
+                Bootstrap is particularly useful for rapid prototyping and building MVPs (Minimum Viable Products) because it provides a solid foundation without requiring extensive design and CSS work. However, it's important to understand that Bootstrap is a tool—not a replacement for understanding core CSS concepts. The best developers learn Bootstrap while also mastering pure CSS and understanding the principles behind responsive design.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Angat Portfolio - CET138 Assignment</p>
+        <p class="footer-subtitle">Created with HTML, CSS, and JavaScript</p>
+    </footer>
+
+    <script src="style.js"></script>
+</body>
+</html>

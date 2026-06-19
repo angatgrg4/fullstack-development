@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Interactivity and Dynamics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <span class="logo-text">Angat Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="fullstack.html" class="nav-link">Full Stack</a></li>
+                <li><a href="html.html" class="nav-link">HTML</a></li>
+                <li><a href="css.html" class="nav-link">CSS</a></li>
+                <li><a href="bootstrap.html" class="nav-link">Bootstrap</a></li>
+                <li><a href="javascript.html" class="nav-link active">JavaScript</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section-hero">
+        <div>
+            <h1>JavaScript</h1>
+            <p>The Programming Language of Web Browsers - Adding Interactivity and Dynamics</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section-content">
+        <div class="content-grid">
+            <div class="content-text">
+                <h2>What is JavaScript?</h2>
+                <p>
+                    JavaScript is a versatile, high-level programming language that runs in web browsers. Unlike HTML, which provides structure, and CSS, which provides styling, JavaScript adds interactivity and dynamic behavior to web pages. It allows developers to create responsive interactions, validate user input, manipulate the DOM (Document Object Model), fetch data from servers, and build complex single-page applications.
+                </p>
+                <p style="margin-top: 1rem;">
+                    Created in 1995 by Brendan Eich, JavaScript has evolved from a simple scripting language to one of the most powerful programming languages in use today. Modern JavaScript includes features like async/await, promises, destructuring, and modules. While originally designed for browsers, JavaScript now runs on servers (Node.js), desktop applications (Electron), and mobile apps through frameworks like React Native.
+                </p>
+                <h3>The Power of JavaScript</h3>
+                <p>
+                    JavaScript is event-driven, allowing you to respond to user interactions like clicks, scrolling, and keyboard input. It can modify HTML elements in real-time, update CSS styles dynamically, and communicate with backend servers without reloading the page (AJAX). This capability to create rich, interactive experiences makes JavaScript essential for modern web development.
+                </p>
+            </div>
+            <div class="content-image">⚡</div>
+        </div>
+
+        <div class="example-box">
+            <h4>Basic JavaScript Syntax</h4>
+            <div class="code-block">
+                <code>
+// Variables
+const name = "John";
+let age = 25;
+var city = "New York";
+
+// Functions
+function greet(person) {
+    return `Hello, ${person}!`;
+}
+
+// Arrow Function
+const add = (a, b) => a + b;
+
+// Events
+button.addEventListener('click', () => {
+    console.log('Button clicked!');
+});
+
+// DOM Manipulation
+document.getElementById('myDiv').textContent = 'Updated!';
+                </code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">
+                JavaScript syntax is flexible and forgiving. Modern JavaScript uses const and let for variable declarations, arrow functions for concise syntax, and template literals for string interpolation.
+            </p>
+        </div>
+
+        <div class="content-grid" style="margin-top: 4rem;">
+            <div class="content-image">🔧</div>
+            <div class="content-text">
+                <h2>Core JavaScript Concepts</h2>
+                <p>
+                    JavaScript includes essential programming concepts like variables, functions, objects, arrays, loops, and conditionals. Understanding these fundamentals is crucial for writing effective code. More advanced concepts include closures, prototypes, asynchronous programming, and functional programming patterns.
+                </p>
+                <h3>Essential JavaScript Features</h3>
+                <ul class="features-list">
+                    <li><strong>Data Types:</strong> Strings, numbers, booleans, arrays, objects, null, undefined</li>
+                    <li><strong>Control Flow:</strong> If/else statements, switch cases, loops (for, while, forEach)</li>
+                    <li><strong>Functions:</strong> Function declarations, arrow functions, function scope</li>
+                    <li><strong>Objects & Arrays:</strong> Complex data structures and methods</li>
+                    <li><strong>DOM Manipulation:</strong> Accessing and modifying HTML elements</li>
+                    <li><strong>Event Handling:</strong> Responding to user interactions</li>
+                    <li><strong>Async Programming:</strong> Callbacks, promises, async/await</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h3>DOM Manipulation Example</h3>
+            <div class="code-block">
+                <code>
+// Selecting Elements
+const button = document.querySelector('button');
+const div = document.getElementById('myDiv');
+
+// Modifying Content
+div.textContent = 'New content';
+div.innerHTML = '&lt;p&gt;HTML content&lt;/p&gt;';
+
+// Changing Styles
+div.style.color = 'red';
+div.classList.add('highlight');
+
+// Creating Elements
+const newElement = document.createElement('p');
+newElement.textContent = 'Created element';
+div.appendChild(newElement);
+
+// Event Listener
+button.addEventListener('click', function() {
+    div.style.display = 'none';
+});
+                </code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-secondary);">
+                The DOM (Document Object Model) is a JavaScript API that allows you to interact with HTML elements. You can select elements, modify their content and styles, create new elements, and respond to events.
+            </p>
+        </div>
+
+        <div class="content-text" style="margin-top: 4rem;">
+            <h2>Modern JavaScript and Frameworks</h2>
+            <p>
+                Modern web development often uses JavaScript frameworks like React, Vue, and Angular. These frameworks abstract DOM manipulation, manage application state, and provide efficient ways to build complex applications. React, for example, uses a virtual DOM to optimize performance. Understanding pure JavaScript is essential before learning any framework, as frameworks are built on JavaScript fundamentals.
+            </p>
+            <h3>JavaScript in Development</h3>
+            <ul class="features-list">
+                <li><strong>Frontend:</strong> React, Vue, Angular, Next.js</li>
+                <li><strong>Backend:</strong> Node.js with Express, Fastify, or Nest.js</li>
+                <li><strong>Full-Stack:</strong> MERN (MongoDB, Express, React, Node.js)</li>
+                <li><strong>APIs:</strong> Fetch API for communicating with servers</li>
+                <li><strong>Testing:</strong> Jest, Mocha, Vitest for automated testing</li>
+                <li><strong>Tooling:</strong> Webpack, Vite, npm, yarn for dependency management</li>
+            </ul>
+        </div>
+
+        <div class="interactive-demo">
+            <h3>🎯 JavaScript Interactive Demonstrations</h3>
+            <p style="margin-bottom: 1rem; color: var(--text-secondary);">Explore JavaScript concepts with live examples:</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 0.8rem; margin-bottom: 1.5rem;">
+                <button onclick="demonstrateVariables()">Variables</button>
+                <button onclick="demonstrateArrays()">Arrays</button>
+                <button onclick="demonstrateLoops()">Loops</button>
+                <button onclick="demonstrateFunctions()">Functions</button>
+            </div>
+            <div id="jsOutput" style="background: var(--tertiary-bg); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color); display: none;">
+                <p><strong style="color: var(--accent-color);">JavaScript Output:</strong></p>
+                <pre id="outputContent" style="color: var(--accent-color); margin-top: 1rem; font-family: monospace; overflow-x: auto; background: var(--primary-bg); padding: 1rem; border-radius: 4px; border-left: 4px solid var(--accent-color);"></pre>
+            </div>
+
+            <div style="margin-top: 2rem; padding: 1.5rem; background: linear-gradient(135deg, rgba(0, 212, 255, 0.05), rgba(255, 0, 110, 0.05)); border: 1px solid var(--border-color); border-radius: 8px;">
+                <h4 style="color: var(--accent-color);">🎮 Interactive Counter Application</h4>
+                <p style="margin: 1rem 0; color: var(--text-secondary); font-size: 0.95rem;">This demonstrates DOM manipulation and event handling:</p>
+                <div style="background: var(--tertiary-bg); padding: 1.5rem; border-radius: 6px; text-align: center;">
+                    <p style="font-size: 2rem; color: var(--accent-color); margin: 0.5rem 0;">
+                        Count: <span id="counter" style="font-weight: bold;">0</span>
+                    </p>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 1rem 0;">Click the buttons to modify the counter:</p>
+                    <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap;">
+                        <button onclick="increment()" style="background: linear-gradient(135deg, var(--success), #20c997); color: var(--primary-bg); border: none; padding: 0.8rem 1.2rem; border-radius: 6px; font-weight: bold; cursor: pointer; font-size: 1.1rem;">+</button>
+                        <button onclick="decrement()" style="background: linear-gradient(135deg, #ff6b6b, #fa5252); color: var(--primary-bg); border: none; padding: 0.8rem 1.2rem; border-radius: 6px; font-weight: bold; cursor: pointer; font-size: 1.1rem;">−</button>
+                        <button onclick="resetCounter()" style="background: linear-gradient(135deg, var(--accent-secondary), #b91c8c); color: var(--primary-bg); border: none; padding: 0.8rem 1.2rem; border-radius: 6px; font-weight: bold; cursor: pointer;">Reset</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-text" style="margin-top: 4rem;">
+            <h2>JavaScript Best Practices</h2>
+            <p>
+                Writing clean, maintainable JavaScript is an art. Following best practices ensures your code is readable, performant, and easy to debug. Use meaningful variable names, keep functions focused on a single task, avoid global variables, and use const/let instead of var. Add comments for complex logic, and write tests to ensure your code works as expected.
+            </p>
+            <h3>Key Principles</h3>
+            <ul class="features-list">
+                <li><strong>Use Meaningful Names:</strong> Variables and functions should clearly indicate their purpose</li>
+                <li><strong>Keep It DRY:</strong> Don't Repeat Yourself—extract reusable code into functions</li>
+                <li><strong>Error Handling:</strong> Use try/catch blocks and proper error messages</li>
+                <li><strong>Performance:</strong> Minimize DOM queries and use event delegation</li>
+                <li><strong>Security:</strong> Validate input, use HTTPS, avoid eval()</li>
+                <li><strong>Documentation:</strong> Use JSDoc comments for function documentation</li>
+            </ul>
+        </div>
+
+        <div class="content-text" style="margin-top: 2rem;">
+            <h2>JavaScript in This Portfolio</h2>
+            <p>
+                This portfolio uses JavaScript to create interactive elements. The navigation bar updates based on scroll position, buttons trigger demos that display output dynamically, and interactive components respond to user input. The JavaScript code is organized and follows modern practices. By examining the style.js file, you can see practical examples of DOM manipulation, event handling, and creating responsive user experiences. This demonstrates how JavaScript transforms static HTML pages into dynamic, interactive applications.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Angat Portfolio - CET138 Assignment</p>
+        <p class="footer-subtitle">Created with HTML, CSS, and JavaScript</p>
+    </footer>
+
+    <script src="style.js"></script>
+</body>
+</html>

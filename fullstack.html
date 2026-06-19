@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is Full Stack Development?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <span class="logo-text">Angat Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="fullstack.html" class="nav-link active">Full Stack</a></li>
+                <li><a href="html.html" class="nav-link">HTML</a></li>
+                <li><a href="css.html" class="nav-link">CSS</a></li>
+                <li><a href="bootstrap.html" class="nav-link">Bootstrap</a></li>
+                <li><a href="javascript.html" class="nav-link">JavaScript</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section-hero">
+        <div>
+            <h1>Full Stack Development</h1>
+            <p>Building Complete Web Applications from Database to User Interface</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section-content">
+        <div class="content-grid">
+            <div class="content-text">
+                <h2>What is Full Stack Development?</h2>
+                <p>
+                    Full Stack Development refers to the development of both the frontend and backend portions of a web application. A full stack developer is a professional who has the expertise to work on all layers of a web application, including the user interface (UI), server-side logic, and database management.
+                </p>
+                <p style="margin-top: 1rem;">
+                    The term "full stack" comes from the concept of a technology stack—the complete set of technologies used to build an application. This includes client-side technologies, server-side technologies, and databases. A full stack developer understands how all these components interact and can build complete, functional applications independently.
+                </p>
+                <h3>Core Components</h3>
+                <p>
+                    The full stack is typically divided into three main layers: the <span class="highlight">Frontend</span> (client-side), the <span class="highlight">Backend</span> (server-side), and the <span class="highlight">Database</span> (data storage). The frontend is what users interact with directly—the visual interface of the website. The backend is the server-side logic that processes requests and manages data. The database stores and retrieves information needed by the application.
+                </p>
+            </div>
+            <div class="content-image">🌐</div>
+        </div>
+
+        <div class="example-box">
+            <h4>The Full Stack Layers</h4>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                <div style="text-align: center; padding: 1.5rem; background: rgba(0, 212, 255, 0.1); border-radius: 8px; border: 1px solid var(--border-color);">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎨</div>
+                    <strong style="color: var(--accent-color);">Frontend</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">HTML, CSS, JavaScript</p>
+                </div>
+                <div style="text-align: center; padding: 1.5rem; background: rgba(255, 0, 110, 0.1); border-radius: 8px; border: 1px solid var(--border-color);">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">⚙️</div>
+                    <strong style="color: var(--accent-secondary);">Backend</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">Node.js, Python, PHP</p>
+                </div>
+                <div style="text-align: center; padding: 1.5rem; background: rgba(74, 222, 128, 0.1); border-radius: 8px; border: 1px solid var(--border-color);">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">💾</div>
+                    <strong style="color: var(--success);">Database</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">MongoDB, MySQL, PostgreSQL</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-grid" style="margin-top: 4rem;">
+            <div class="content-image">👨‍💻</div>
+            <div class="content-text">
+                <h2>Why Full Stack Development Matters</h2>
+                <p>
+                    In today's web development industry, full stack developers are highly sought after. They bridge the gap between design and functionality, allowing for seamless communication between different parts of an application. This holistic understanding enables them to troubleshoot issues more effectively and create more cohesive user experiences.
+                </p>
+                <h3>Key Benefits</h3>
+                <ul class="features-list">
+                    <li><strong>End-to-End Development:</strong> Ability to build complete applications independently</li>
+                    <li><strong>Better Problem Solving:</strong> Understanding the full context of how systems interact</li>
+                    <li><strong>Enhanced Communication:</strong> Can collaborate effectively with all team members</li>
+                    <li><strong>Career Flexibility:</strong> Opportunities in various roles and industries</li>
+                    <li><strong>Rapid Development:</strong> Faster iteration and deployment of features</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h3>🏗️ Full Stack Architecture Demo</h3>
+            <p style="margin-bottom: 1rem; color: var(--text-secondary);">Click the button to see how data flows through a full stack application:</p>
+            <button onclick="demonstrateFullStackFlow()" style="margin-bottom: 1rem;">Show Data Flow</button>
+            <div id="fullStackDemo" style="display: none;">
+                <div style="margin-top: 1rem; padding: 1.5rem; background: var(--tertiary-bg); border-radius: 8px; border: 1px solid var(--border-color);">
+                    <div style="display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 1rem; align-items: center; margin-bottom: 1.5rem;">
+                        <!-- Frontend -->
+                        <div style="padding: 1.5rem; background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 212, 255, 0.05)); border: 2px solid var(--accent-color); border-radius: 8px; text-align: center;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎨</div>
+                            <strong style="color: var(--accent-color); display: block; margin: 0.5rem 0;">FRONTEND</strong>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">HTML, CSS, JavaScript</p>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0.5rem 0 0 0;">User Interface</p>
+                        </div>
+                        
+                        <!-- Arrow -->
+                        <div style="font-size: 1.5rem; color: var(--accent-color);">→</div>
+                        
+                        <!-- Backend -->
+                        <div style="padding: 1.5rem; background: linear-gradient(135deg, rgba(255, 0, 110, 0.1), rgba(255, 0, 110, 0.05)); border: 2px solid var(--accent-secondary); border-radius: 8px; text-align: center;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">⚙️</div>
+                            <strong style="color: var(--accent-secondary); display: block; margin: 0.5rem 0;">BACKEND</strong>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Node.js, Python, PHP</p>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0.5rem 0 0 0;">Business Logic</p>
+                        </div>
+                        
+                        <!-- Arrow -->
+                        <div style="font-size: 1.5rem; color: var(--accent-secondary);">→</div>
+                        
+                        <!-- Database -->
+                        <div style="padding: 1.5rem; background: linear-gradient(135deg, rgba(74, 222, 128, 0.1), rgba(74, 222, 128, 0.05)); border: 2px solid var(--success); border-radius: 8px; text-align: center;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">💾</div>
+                            <strong style="color: var(--success); display: block; margin: 0.5rem 0;">DATABASE</strong>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">MongoDB, MySQL, PostgreSQL</p>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0.5rem 0 0 0;">Data Storage</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Data Flow Explanation -->
+                    <div id="flowExplanation" style="display: none; margin-top: 1.5rem; padding: 1rem; background: rgba(0, 212, 255, 0.05); border-radius: 6px; border-left: 4px solid var(--accent-color);">
+                        <strong style="color: var(--accent-color);">Data Flow Example:</strong>
+                        <ol style="margin: 0.8rem 0 0 1.5rem; color: var(--text-secondary);">
+                            <li>User fills out a form on the <span style="color: var(--accent-color);">Frontend</span></li>
+                            <li>JavaScript captures the data and sends it to the <span style="color: var(--accent-secondary);">Backend</span></li>
+                            <li>Backend processes the request and validates the data</li>
+                            <li>Backend sends a query to the <span style="color: var(--success);">Database</span></li>
+                            <li>Database stores/retrieves the data</li>
+                            <li>Backend formats the response and sends it back</li>
+                            <li>Frontend receives the response and updates the user interface</li>
+                            <li>User sees the results immediately</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-text" style="margin-top: 4rem;">
+            <h2>Technologies in This Portfolio</h2>
+            <p>
+                This portfolio demonstrates full stack development using fundamental web technologies. We utilize <span class="highlight">HTML</span> for semantic structure, <span class="highlight">CSS</span> for modern styling and responsive design, and <span class="highlight">JavaScript</span> for client-side interactivity. The <span class="highlight">Bootstrap framework</span> is used to create responsive, mobile-first components. These technologies form the foundation of modern web development and are essential skills for any full stack developer.
+            </p>
+            <p style="margin-top: 1rem;">
+                Understanding these technologies is not just about learning syntax—it's about comprehending how different components work together to create seamless user experiences. Whether you're building a simple website or a complex web application, full stack development skills are invaluable in today's digital world.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Angat Portfolio - CET138 Assignment</p>
+        <p class="footer-subtitle">Created with HTML, CSS, and JavaScript</p>
+    </footer>
+
+    <script src="style.js"></script>
+</body>
+</html>
